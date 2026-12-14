@@ -127,7 +127,7 @@
   },
   "Slow-Cooker_Red_Wine-Braised_Short_Ribs": {
     "health": "Indulgent",
-    "time": "2 hours",
+    "time": "30 minutes plus 8 to 9 hours slow cooking",
     "servings": "Serves 4",
     "cuisine": "French",
     "source": "America's Test Kitchen",
@@ -685,19 +685,19 @@
   },
   "homemade_pizza": {
     "health": "Moderate",
-    "time": "15 minutes per pizza (plus 1-1.5 hours rising)",
+    "time": "15 minutes per pizza plus 1 to 1½ hours rising",
     "servings": "",
     "cuisine": "Italian",
-    "source": "Serious Eats",
-    "source_url": "https://www.seriouseats.com/foolproof-pan-pizza-recipe",
+    "source": "Claude (original)",
+    "source_url": "https://davidmallison.github.io/menubuilder-recipes/homemade_pizza",
     "video_url": ""
   },
   "homemade_pizza_rolls": {
     "health": "Moderate",
-    "time": "18 minutes (plus rising)",
+    "time": "40 minutes plus 45 to 60 minutes rising",
     "servings": "",
     "cuisine": "Italian",
-    "source": "",
+    "source": "Claude (original)",
     "source_url": "https://davidmallison.github.io/menubuilder-recipes/homemade_pizza_rolls",
     "video_url": ""
   },
