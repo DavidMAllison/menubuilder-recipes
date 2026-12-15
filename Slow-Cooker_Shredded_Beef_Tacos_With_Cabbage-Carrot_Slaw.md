@@ -34,7 +34,7 @@
 
 ## Instructions
 
-1. 1. Microwave onion, anchos, garlic, tomato paste, oil, chipotle, and cinnamon in bowl, stirring occasionally, until onion is softened, about 5 minutes; transfer to slow cooker. Stir in water and honey. Season beef with salt and pepper and stir into slow cooker. Cover and cook until beef is tender, 7 to 8 hours on low or 4 to 5 hours on high.
+1. Microwave onion, anchos, garlic, tomato paste, oil, chipotle, and cinnamon in bowl, stirring occasionally, until onion is softened, about 5 minutes; transfer to slow cooker. Stir in water and honey. Season beef with salt and pepper and stir into slow cooker. Cover and cook until beef is tender, 7 to 8 hours on low or 4 to 5 hours on high.
 2. Combine cabbage, carrot, jalapeño, lime juice, cilantro, and ½ teaspoon salt in large bowl. Cover and refrigerate until ready to serve.
 3. Using slotted spoon, transfer beef to another large bowl. Using potato masher, smash beef until coarsely shredded; cover to keep warm.
 4. Process cooking liquid in blender until smooth, about 1 minute. Adjust sauce consistency with extra hot water as needed. Season with salt and pepper to taste. Toss beef with 1 cup sauce. Toss slaw to recombine. Serve beef with tortillas, slaw, and queso fresco, passing lime wedges and remaining sauce separately.
