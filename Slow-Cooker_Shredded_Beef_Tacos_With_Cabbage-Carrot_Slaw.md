@@ -2,6 +2,8 @@
 
 ## Ingredients
 
+### Chile Sauce
+
 - 1/2 onion, chopped fine
 - 1 ounce (2 to 3) dried ancho chiles, stemmed, seeded, and torn into 1-inch pieces (1/2 cup)
 - 3 garlic cloves, minced
@@ -11,13 +13,22 @@
 - 1/2 teaspoon ground cinnamon
 - 3/4 cup water
 - 1 tablespoon honey
+
+### Beef
+
 - 2 pounds boneless beef chuck-eye roast, pulled apart at seams, trimmed, and cut into 1½-inch pieces
 - Salt and pepper
+
+### Cabbage-Carrot Slaw
+
 - 1/2 head napa cabbage, cored and sliced thin (6 cups)
 - 1 carrot, peeled and shredded
 - 1 jalapeño chile, stemmed, seeded, and sliced thin
 - 1/2 cup lime juice (2 limes), plus lime wedges for serving
 - 1/4 cup chopped fresh cilantro
+
+### To Serve
+
 - 12-18 (6-inch) corn tortillas, warmed
 - crumbled queso fresco
 

@@ -2,6 +2,8 @@
 
 ## Ingredients
 
+### Adobo Marinade
+
 - 2 oz or 3 ancho chiles (rinsed, stemmed and seeded)
 - 1/2 cup white onion (coarsely-chopped)
 - 2 garlic cloves (peeled)
@@ -10,13 +12,22 @@
 - 1 teaspoon brown sugar
 - 3/4 teaspoon kosher or sea salt
 - 2 tablespoons vegetable oil
+
+### Fish
+
 - 1 pound mild, firm fish fillets (snapper, striped bass, rock fish, snook, or tilapia)
+
+### Pineapple Salsa
+
 - 4 pineapple slices
 - 1 jalapeño or serrano chile (chopped, or to taste)
 - 3 tablespoons chopped cilantro
 - 1 tablespoon freshly squeezed lime juice (or to taste)
 - 1 tablespoon olive oil
 - Kosher or coarse sea salt, to taste
+
+### To Serve
+
 - Corn tortillas, for serving
 
 ## Instructions
