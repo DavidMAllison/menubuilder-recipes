@@ -1063,7 +1063,7 @@
   },
   "Spicy_beef_bulgogi_Maeun-sobulgogi_매운소불고기": {
     "health": "Moderate",
-    "time": "33 minutes",
+    "time": "25 minutes",
     "servings": "2 to 4 servings",
     "cuisine": "Korean",
     "source": "Maangchi",
@@ -1736,15 +1736,6 @@
     "source_url": "https://archanaskitchen.com/recipe/nihari-gosht-recipe",
     "video_url": ""
   },
-  "Chicken_Fricassee_(Poulet_à_la_Fricassée)_with_Onion_and_Mushroom_Garnish": {
-    "health": "Moderate",
-    "time": "Approximately 1 hour",
-    "servings": "",
-    "cuisine": "French",
-    "source": "Julia Child",
-    "source_url": "https://davidmallison.github.io/menubuilder-recipes/Chicken_Fricassee_(Poulet_à_la_Fricassée)_with_Onion_and_Mushroom_Garnish",
-    "video_url": ""
-  },
   "Chicken_Cacciatore": {
     "health": "Heart-Healthy",
     "time": "70 minutes",
@@ -2316,7 +2307,7 @@
     "health": "Moderate",
     "time": "2 hours 20 minutes",
     "servings": "",
-    "cuisine": "",
+    "cuisine": "Italian",
     "source": "America's Test Kitchen",
     "source_url": "https://www.americastestkitchen.com/recipes/4662-baked-ziti",
     "video_url": "https://player.zype.com/embed/5b400abe4b32992a31060650.html"
@@ -2370,7 +2361,7 @@
     "health": "Heart-Healthy",
     "time": "45 minutes",
     "servings": "",
-    "cuisine": "",
+    "cuisine": "French",
     "source": "America's Test Kitchen",
     "source_url": "https://www.americastestkitchen.com/recipes/13200-sheet-pan-lemon-thyme-roasted-chicken-with-ratatouille",
     "video_url": ""
@@ -2487,7 +2478,7 @@
     "health": "Moderate",
     "time": "40 minutes",
     "servings": "",
-    "cuisine": "",
+    "cuisine": "Mexican",
     "source": "America's Test Kitchen",
     "source_url": "https://www.americastestkitchen.com/recipes/16944-green-pork-posole-bowl",
     "video_url": ""
@@ -2496,7 +2487,7 @@
     "health": "Moderate",
     "time": "45 minutes",
     "servings": "",
-    "cuisine": "",
+    "cuisine": "American",
     "source": "America's Test Kitchen",
     "source_url": "https://www.americastestkitchen.com/recipes/15780-dijon-butter-salmon-with-herbed-rice-and-peas",
     "video_url": ""
@@ -2532,7 +2523,7 @@
     "health": "Moderate",
     "time": "30 minutes",
     "servings": "",
-    "cuisine": "",
+    "cuisine": "Italian",
     "source": "America's Test Kitchen",
     "source_url": "https://www.americastestkitchen.com/recipes/11875-shrimp-and-orzo-risotto-with-saffron-and-lemon",
     "video_url": ""
@@ -2568,7 +2559,7 @@
     "health": "Moderate",
     "time": "30 minutes",
     "servings": "",
-    "cuisine": "",
+    "cuisine": "Vietnamese",
     "source": "America's Test Kitchen",
     "source_url": "https://www.americastestkitchen.com/recipes/14272-caramelized-black-pepper-chicken",
     "video_url": ""
@@ -2640,7 +2631,7 @@
     "health": "Indulgent",
     "time": "25 min",
     "servings": "",
-    "cuisine": "",
+    "cuisine": "Italian",
     "source": "America's Test Kitchen",
     "source_url": "https://www.americastestkitchen.com/recipes/2044-fettuccine-alfredo",
     "video_url": "https://player.zype.com/embed/5b400a474b32992a3105ec03.html"
@@ -2658,7 +2649,7 @@
     "health": "Moderate",
     "time": "2 hours",
     "servings": "",
-    "cuisine": "",
+    "cuisine": "Vietnamese",
     "source": "America's Test Kitchen",
     "source_url": "https://www.americastestkitchen.com/recipes/16625-ga-kho-g-ng-vietnamese-caramel-braised-chicken-with-ginger",
     "video_url": "https://player.zype.com/embed/6744db2d46d77000016a6438.html"
@@ -2667,7 +2658,7 @@
     "health": "Heart-Healthy",
     "time": "45 minutes",
     "servings": "",
-    "cuisine": "",
+    "cuisine": "Japanese",
     "source": "America's Test Kitchen",
     "source_url": "https://www.americastestkitchen.com/recipes/17076-ginger-soy-ahi-tuna-rice-bowls",
     "video_url": ""
@@ -2703,7 +2694,7 @@
     "health": "Heart-Healthy",
     "time": "1 hour",
     "servings": "",
-    "cuisine": "",
+    "cuisine": "Japanese",
     "source": "America's Test Kitchen",
     "source_url": "https://www.americastestkitchen.com/recipes/15953-kare-raisu-japanese-curry-rice-with-chicken",
     "video_url": "https://player.zype.com/embed/69a5dd0e0d205ca1b5f29923.html"
@@ -2775,7 +2766,7 @@
     "health": "Moderate",
     "time": "1 hour 15 minutes",
     "servings": "",
-    "cuisine": "",
+    "cuisine": "American",
     "source": "America's Test Kitchen",
     "source_url": "https://www.americastestkitchen.com/recipes/8537-one-pan-pork-tenderloin-with-green-beans-and-potatoes",
     "video_url": ""
@@ -2784,7 +2775,7 @@
     "health": "Heart-Healthy",
     "time": "1 hour 5 minutes",
     "servings": "",
-    "cuisine": "",
+    "cuisine": "Italian",
     "source": "America's Test Kitchen",
     "source_url": "https://www.americastestkitchen.com/recipes/13423-one-pot-shrimp-piccata-pasta",
     "video_url": "https://player.zype.com/embed/69dff3cbbc22fd5f2f9971a9.html"
@@ -2802,7 +2793,7 @@
     "health": "Heart-Healthy",
     "time": "1 hour 15 minutes",
     "servings": "",
-    "cuisine": "",
+    "cuisine": "Italian",
     "source": "America's Test Kitchen",
     "source_url": "https://www.americastestkitchen.com/recipes/11137-pasta-e-fagioli",
     "video_url": "https://player.zype.com/embed/5d66c7aa2669cc58fa9725ac.html"
@@ -2829,7 +2820,7 @@
     "health": "Moderate",
     "time": "30 minutes",
     "servings": "",
-    "cuisine": "",
+    "cuisine": "Thai",
     "source": "America's Test Kitchen",
     "source_url": "https://www.americastestkitchen.com/recipes/9803-thai-style-red-curry-chicken-with-vegetables",
     "video_url": ""
@@ -2838,7 +2829,7 @@
     "health": "Heart-Healthy",
     "time": "30 minutes",
     "servings": "",
-    "cuisine": "",
+    "cuisine": "Thai",
     "source": "America's Test Kitchen",
     "source_url": "https://www.americastestkitchen.com/recipes/11290-thai-chicken-salad",
     "video_url": ""
@@ -2856,7 +2847,7 @@
     "health": "Moderate",
     "time": "1 hour",
     "servings": "",
-    "cuisine": "",
+    "cuisine": "American",
     "source": "America's Test Kitchen",
     "source_url": "https://www.americastestkitchen.com/recipes/13196-sheet-pan-honey-mustard-glazed-chicken-with-roasted-sweet-potato-salad",
     "video_url": ""
@@ -2892,7 +2883,7 @@
     "health": "Moderate",
     "time": "35 minutes",
     "servings": "",
-    "cuisine": "",
+    "cuisine": "Thai",
     "source": "America's Test Kitchen",
     "source_url": "https://www.americastestkitchen.com/recipes/17519-fried-rice-with-shrimp-lime-and-peanuts",
     "video_url": ""
@@ -2901,7 +2892,7 @@
     "health": "Moderate",
     "time": "55 minutes",
     "servings": "",
-    "cuisine": "",
+    "cuisine": "Mediterranean",
     "source": "America's Test Kitchen",
     "source_url": "https://www.americastestkitchen.com/recipes/17169-creamy-saffron-orzo-with-spiced-garlic-butter-shrimp",
     "video_url": ""
@@ -2937,7 +2928,7 @@
     "health": "Heart-Healthy",
     "time": "50 minutes",
     "servings": "",
-    "cuisine": "",
+    "cuisine": "Thai",
     "source": "America's Test Kitchen",
     "source_url": "https://www.americastestkitchen.com/recipes/13997-hearty-green-salad-with-spicy-peanut-chicken",
     "video_url": "https://player.zype.com/embed/60ad5499860274000102d811.html"
@@ -2964,7 +2955,7 @@
     "health": "Moderate",
     "time": "1 hour 15 minutes",
     "servings": "",
-    "cuisine": "",
+    "cuisine": "American",
     "source": "americastestkitchen.com",
     "source_url": "https://www.americastestkitchen.com/recipes/1395-hearty-lentil-soup",
     "video_url": ""
@@ -2973,7 +2964,7 @@
     "health": "Moderate",
     "time": "35 minutes",
     "servings": "",
-    "cuisine": "",
+    "cuisine": "Middle Eastern",
     "source": "americastestkitchen.com",
     "source_url": "https://www.americastestkitchen.com/recipes/17837-crispy-za'atar-chicken-cutlets-with-sweet-potato-wedges",
     "video_url": ""
@@ -3018,7 +3009,7 @@
     "health": "Heart-Healthy",
     "time": "50 minutes",
     "servings": "",
-    "cuisine": "",
+    "cuisine": "Thai",
     "source": "America's Test Kitchen",
     "source_url": "https://www.americastestkitchen.com/recipes/17145-thai-spiced-red-lentil-soup-with-coconut-and-corn",
     "video_url": ""
@@ -3036,7 +3027,7 @@
     "health": "Heart-Healthy",
     "time": "6 hours",
     "servings": "",
-    "cuisine": "Southwest (Tex-Mex), US & Canada",
+    "cuisine": "Mexican",
     "source": "americastestkitchen.com",
     "source_url": "https://www.americastestkitchen.com/recipes/9801-slow-cooker-chicken-tortilla-soup",
     "video_url": ""
@@ -3063,7 +3054,7 @@
     "health": "Heart-Healthy",
     "time": "45 minutes",
     "servings": "",
-    "cuisine": "",
+    "cuisine": "Spanish",
     "source": "americastestkitchen.com",
     "source_url": "https://www.americastestkitchen.com/recipes/100076-pork-tenderloin-with-white-beans-and-romesco",
     "video_url": ""
@@ -3090,7 +3081,7 @@
     "health": "Moderate",
     "time": "30 minutes",
     "servings": "",
-    "cuisine": "Asian",
+    "cuisine": "Indonesian",
     "source": "butterjoykitchen.com",
     "source_url": "https://butterjoykitchen.com/ground-pork-stir-fry/",
     "video_url": ""
@@ -3117,7 +3108,7 @@
     "health": "Heart-Healthy",
     "time": "40 minutes",
     "servings": "",
-    "cuisine": "",
+    "cuisine": "Mexican",
     "source": "americastestkitchen.com",
     "source_url": "https://www.americastestkitchen.com/recipes/11116-quick-green-chicken-chili",
     "video_url": ""
@@ -3126,7 +3117,7 @@
     "health": "Moderate",
     "time": "1 hour 45 minutes",
     "servings": "",
-    "cuisine": "Asian",
+    "cuisine": "Chinese",
     "source": "americastestkitchen.com",
     "source_url": "https://www.americastestkitchen.com/recipes/17385-crispy-brown-rice-with-soy-chicken-and-shiitake-mushrooms",
     "video_url": ""
@@ -3144,7 +3135,7 @@
     "health": "Heart-Healthy",
     "time": "1 hour 30 minutes",
     "servings": "",
-    "cuisine": "Mexican, American, Latin America & Caribbean, US & Canada",
+    "cuisine": "American",
     "source": "americastestkitchen.com",
     "source_url": "https://www.americastestkitchen.com/recipes/11167-one-pot-chicken-chili-with-cornmeal-dumplings",
     "video_url": ""
@@ -3153,7 +3144,7 @@
     "health": "Heart-Healthy",
     "time": "40 minutes",
     "servings": "",
-    "cuisine": "Chinese, Asia",
+    "cuisine": "Chinese",
     "source": "americastestkitchen.com",
     "source_url": "https://www.americastestkitchen.com/recipes/15810-gan-bian-si-ji-dou-(sichuan-green-beans)",
     "video_url": ""
@@ -3162,7 +3153,7 @@
     "health": "Moderate",
     "time": "13 hours",
     "servings": "",
-    "cuisine": "",
+    "cuisine": "Mexican",
     "source": "americastestkitchen.com",
     "source_url": "https://www.americastestkitchen.com/recipes/10710-slow-cooker-shredded-beef-tacos-with-cabbage-carrot-slaw",
     "video_url": ""
@@ -3171,7 +3162,7 @@
     "health": "Heart-Healthy",
     "time": "1 hour",
     "servings": "",
-    "cuisine": "",
+    "cuisine": "Indian",
     "source": "americastestkitchen.com",
     "source_url": "https://www.americastestkitchen.com/recipes/17411-spiced-ginger-chicken-with-potatoes-cauliflower-and-pickled-onions",
     "video_url": ""
