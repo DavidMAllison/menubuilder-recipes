@@ -3207,7 +3207,7 @@
     "health": "Heart-Healthy",
     "time": "45 minutes",
     "servings": "",
-    "cuisine": "",
+    "cuisine": "American",
     "source": "America's Test Kitchen",
     "source_url": "https://www.americastestkitchen.com/recipes/13202-sheet-pan-herbed-salmon-cakes-with-asparagus-and-lemon-herb-sauce",
     "video_url": ""
@@ -3216,7 +3216,7 @@
     "health": "Moderate",
     "time": "1 hour 15 minutes",
     "servings": "",
-    "cuisine": "",
+    "cuisine": "Mediterranean",
     "source": "America's Test Kitchen",
     "source_url": "https://www.americastestkitchen.com/recipes/12953-one-pan-roasted-salmon-with-white-beans-fennel-and-tomatoes",
     "video_url": ""
@@ -3225,7 +3225,7 @@
     "health": "Heart-Healthy",
     "time": "15 minutes",
     "servings": "",
-    "cuisine": "African",
+    "cuisine": "Moroccan",
     "source": "Serious Eats - https://www.seriouseats.com/chermoula-shrimp-spring-vegetables-recipe-11951441",
     "source_url": "https://www.seriouseats.com/chermoula-shrimp-spring-vegetables-recipe-11951441",
     "video_url": ""
@@ -3288,7 +3288,7 @@
     "health": "Heart-Healthy",
     "time": "6 hours",
     "servings": "",
-    "cuisine": "",
+    "cuisine": "Italian",
     "source": "America's Test Kitchen",
     "source_url": "https://www.americastestkitchen.com/recipes/10621-slow-cooker-italian-vegetable-stew",
     "video_url": ""
@@ -3297,9 +3297,252 @@
     "health": "Heart-Healthy",
     "time": "1 hour",
     "servings": "",
-    "cuisine": "",
+    "cuisine": "Italian",
     "source": "America's Test Kitchen",
     "source_url": "https://www.americastestkitchen.com/recipes/11102-one-pan-pork-tenderloin-and-panzanella-salad",
+    "video_url": ""
+  },
+  "Pan-Seared_Salmon_with_Mediterranean_Chickpea_Salad": {
+    "health": "Heart-Healthy",
+    "time": "30 minutes",
+    "servings": "",
+    "cuisine": "",
+    "source": "America's Test Kitchen",
+    "source_url": "https://www.americastestkitchen.com/recipes/17784-pan-seared-salmon-with-mediterranean-chickpea-salad",
+    "video_url": ""
+  },
+  "White_Bean_and_Tuna_Salad": {
+    "health": "Heart-Healthy",
+    "time": "9 hours 30 minutes",
+    "servings": "",
+    "cuisine": "",
+    "source": "America's Test Kitchen",
+    "source_url": "https://www.americastestkitchen.com/recipes/12508-white-bean-and-tuna-salad",
+    "video_url": ""
+  },
+  "Mediterranean_Couscous_Salad_with_Smoked_Trout": {
+    "health": "Moderate",
+    "time": "",
+    "servings": "",
+    "cuisine": "",
+    "source": "America's Test Kitchen",
+    "source_url": "https://www.americastestkitchen.com/recipes/13956-mediterranean-couscous-salad-with-smoked-trout",
+    "video_url": ""
+  },
+  "Mediterranean_Steak_and_Pita_Salad": {
+    "health": "Moderate",
+    "time": "30 minutes",
+    "servings": "",
+    "cuisine": "",
+    "source": "America's Test Kitchen",
+    "source_url": "https://www.americastestkitchen.com/recipes/11362-mediterranean-steak-and-pita-salad",
+    "video_url": ""
+  },
+  "Greek_Beef_Kebabs": {
+    "health": "Moderate",
+    "time": "30 minutes",
+    "servings": "",
+    "cuisine": "",
+    "source": "America's Test Kitchen",
+    "source_url": "https://www.americastestkitchen.com/recipes/6658-greek-beef-kebabs",
+    "video_url": ""
+  },
+  "Shrimp_and_White_Bean_Salad_with_Garlic_Toasts": {
+    "health": "Heart-Healthy",
+    "time": "",
+    "servings": "",
+    "cuisine": "",
+    "source": "America's Test Kitchen",
+    "source_url": "https://www.americastestkitchen.com/recipes/14073-shrimp-and-white-bean-salad-with-garlic-toasts",
+    "video_url": ""
+  },
+  "30-Minute_Shrimp_and_Pasta_Salad_with_Fennel_and_Feta": {
+    "health": "Moderate",
+    "time": "",
+    "servings": "",
+    "cuisine": "",
+    "source": "America's Test Kitchen",
+    "source_url": "https://www.americastestkitchen.com/recipes/5250-30-minute-shrimp-and-pasta-salad-with-fennel-and-feta",
+    "video_url": ""
+  },
+  "Shrimp_with_Warm_Barley_Salad": {
+    "health": "Heart-Healthy",
+    "time": "35 minutes",
+    "servings": "",
+    "cuisine": "",
+    "source": "America's Test Kitchen",
+    "source_url": "https://www.americastestkitchen.com/recipes/16411-shrimp-with-warm-barley-salad",
+    "video_url": ""
+  },
+  "Seared_Tilapia_with_Olive_Vinaigrette_and_Warm_Chickpea_Salad": {
+    "health": "Heart-Healthy",
+    "time": "40 minutes",
+    "servings": "",
+    "cuisine": "",
+    "source": "America's Test Kitchen",
+    "source_url": "https://www.americastestkitchen.com/recipes/15993-seared-tilapia-with-olive-vinaigrette-and-warm-chickpea-salad",
+    "video_url": ""
+  },
+  "Bulgur_with_Roasted_Vegetables_White_Beans_and_Arugula_Salad": {
+    "health": "Heart-Healthy",
+    "time": "1 hour",
+    "servings": "",
+    "cuisine": "",
+    "source": "America's Test Kitchen",
+    "source_url": "https://www.americastestkitchen.com/recipes/15886-bulgur-with-roasted-vegetables-white-beans-and-arugula-salad",
+    "video_url": ""
+  },
+  "Tahini-Tuna_Quinoa_Bowl": {
+    "health": "Heart-Healthy",
+    "time": "50 minutes",
+    "servings": "",
+    "cuisine": "",
+    "source": "America's Test Kitchen",
+    "source_url": "https://www.americastestkitchen.com/recipes/16854-tahini-tuna-quinoa-bowl",
+    "video_url": ""
+  },
+  "Slow-Cooker_Mediterranean_Lentil_Salad": {
+    "health": "Heart-Healthy",
+    "time": "7 hours",
+    "servings": "",
+    "cuisine": "",
+    "source": "America's Test Kitchen",
+    "source_url": "https://www.americastestkitchen.com/recipes/10191-slow-cooker-mediterranean-lentil-salad",
+    "video_url": ""
+  },
+  "Mediterranean_Lettuce_Cups_with_Quinoa_Olives_and_Feta": {
+    "health": "Heart-Healthy",
+    "time": "1 hour",
+    "servings": "",
+    "cuisine": "",
+    "source": "America's Test Kitchen",
+    "source_url": "https://www.americastestkitchen.com/recipes/11667-mediterranean-lettuce-cups-with-quinoa-olives-and-feta",
+    "video_url": ""
+  },
+  "Pan-Seared_Flounder_with_Burst_Cherry_Tomato_Sauce": {
+    "health": "Heart-Healthy",
+    "time": "35 minutes",
+    "servings": "",
+    "cuisine": "",
+    "source": "America's Test Kitchen",
+    "source_url": "https://www.americastestkitchen.com/recipes/17174-pan-seared-flounder-with-burst-cherry-tomato-sauce",
+    "video_url": ""
+  },
+  "Baked_Haddock_with_Garlic_Green_Beans": {
+    "health": "Moderate",
+    "time": "30 minutes",
+    "servings": "",
+    "cuisine": "",
+    "source": "America's Test Kitchen",
+    "source_url": "https://www.americastestkitchen.com/recipes/7201-baked-haddock-with-garlic-green-beans",
+    "video_url": ""
+  },
+  "Smoky_Chickpea_Stew_with_Swiss_Chard_and_Cod": {
+    "health": "Heart-Healthy",
+    "time": "1 hour",
+    "servings": "",
+    "cuisine": "",
+    "source": "America's Test Kitchen",
+    "source_url": "https://www.americastestkitchen.com/recipes/17489-smoky-chickpea-stew-with-swiss-chard-and-cod",
+    "video_url": ""
+  },
+  "Moroccan_Fish_Tagine": {
+    "health": "Heart-Healthy",
+    "time": "40 minutes",
+    "servings": "",
+    "cuisine": "",
+    "source": "America's Test Kitchen",
+    "source_url": "https://www.americastestkitchen.com/recipes/12828-moroccan-fish-tagine",
+    "video_url": "https://player.zype.com/embed/600788dbd8c52800010ba186.html"
+  },
+  "Pesce_AllAcqua_Pazza_Southern_Italian_Poached_Fish": {
+    "health": "Heart-Healthy",
+    "time": "35 minutes",
+    "servings": "",
+    "cuisine": "",
+    "source": "America's Test Kitchen",
+    "source_url": "https://www.americastestkitchen.com/recipes/13987-pesce-all-acqua-pazza-southern-italian-poached-fish",
+    "video_url": "https://player.zype.com/embed/6218e9f7e7889c000173440f.html"
+  },
+  "Greek-Style_Shrimp_with_Tomatoes_and_Feta": {
+    "health": "Moderate",
+    "time": "1 hour",
+    "servings": "",
+    "cuisine": "",
+    "source": "America's Test Kitchen",
+    "source_url": "https://www.americastestkitchen.com/recipes/6139-greek-style-shrimp-with-tomatoes-and-feta",
+    "video_url": "https://player.zype.com/embed/5b400ad54b32992a31060987.html"
+  },
+  "Shrimp_with_Tomatoes_Fennel_and_Chickpeas": {
+    "health": "Heart-Healthy",
+    "time": "1 hour",
+    "servings": "",
+    "cuisine": "",
+    "source": "America's Test Kitchen",
+    "source_url": "https://www.americastestkitchen.com/recipes/14286-shrimp-with-tomatoes-fennel-and-chickpeas",
+    "video_url": ""
+  },
+  "Mediterranean_Turkey_Burgers_with_Shaved_Zucchini_Salad_and_Ricotta": {
+    "health": "Moderate",
+    "time": "35 minutes",
+    "servings": "",
+    "cuisine": "",
+    "source": "America's Test Kitchen",
+    "source_url": "https://www.americastestkitchen.com/recipes/12906-mediterranean-turkey-burgers-with-shaved-zucchini-salad-and-ricotta",
+    "video_url": ""
+  },
+  "Skillet_Turkey_Meatballs_with_Lemony_Rice": {
+    "health": "Heart-Healthy",
+    "time": "1 hour 15 minutes",
+    "servings": "",
+    "cuisine": "",
+    "source": "America's Test Kitchen",
+    "source_url": "https://www.americastestkitchen.com/recipes/8327-skillet-turkey-meatballs-with-lemony-rice",
+    "video_url": ""
+  },
+  "Turkey_Cutlets_with_Barley_and_Swiss_Chard": {
+    "health": "Heart-Healthy",
+    "time": "30 minutes",
+    "servings": "",
+    "cuisine": "",
+    "source": "America's Test Kitchen",
+    "source_url": "https://www.americastestkitchen.com/recipes/8546-turkey-cutlets-with-barley-and-swiss-chard",
+    "video_url": ""
+  },
+  "Briam": {
+    "health": "Heart-Healthy",
+    "time": "1 hour 50 minutes",
+    "servings": "",
+    "cuisine": "",
+    "source": "America's Test Kitchen",
+    "source_url": "https://www.americastestkitchen.com/recipes/14133-briam",
+    "video_url": "https://player.zype.com/embed/646e07bcf7356f0001eca732.html"
+  },
+  "Sicilian_White_Beans_and_Escarole": {
+    "health": "Heart-Healthy",
+    "time": "35 minutes",
+    "servings": "",
+    "cuisine": "",
+    "source": "America's Test Kitchen",
+    "source_url": "https://www.americastestkitchen.com/recipes/14384-sicilian-white-beans-and-escarole",
+    "video_url": ""
+  },
+  "One-Pot_Lentils_and_Rice_with_Yogurt_Sauce_and_Crunchy_Toasted_Almonds": {
+    "health": "Heart-Healthy",
+    "time": "1 hour 30 minutes",
+    "servings": "",
+    "cuisine": "",
+    "source": "America's Test Kitchen",
+    "source_url": "https://www.americastestkitchen.com/recipes/13226-one-pot-lentils-and-rice-with-yogurt-sauce-and-crunchy-toasted-almonds",
+    "video_url": ""
+  },
+  "Stuffed_Eggplant_with_Bulgur": {
+    "health": "Heart-Healthy",
+    "time": "1 hour 30 minutes",
+    "servings": "",
+    "cuisine": "",
+    "source": "America's Test Kitchen",
+    "source_url": "https://www.americastestkitchen.com/recipes/13743-stuffed-eggplant-with-bulgur",
     "video_url": ""
   }
 }
