@@ -49,3 +49,7 @@
 6. **Combine:** Return noodles to pan, pour sauce over everything, toss until evenly coated. Serve immediately.
 
 7. **Garnish:** Top with aonori and beni shoga if using.
+
+## Healthier Swaps
+
+- Boneless skinless chicken thighs instead of pork belly (0.75 lbs)

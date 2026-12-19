@@ -51,3 +51,7 @@
 4. **Make the white sauce:** Whisk the mayonnaise, yogurt, sugar, vinegar, lemon juice, parsley, and a hefty 2 teaspoons of black pepper. Season with salt.
 
 5. **Serve:** Rewarm the chicken with all its juices in the skillet over medium-high. Plate rice topped with chicken, with lettuce, tomato, and pita alongside. Drizzle with white sauce; hot sauce on the side for adults.
+
+## Healthier Swaps
+
+- Plain greek yogurt instead of mayonnaise (0.25 cup)

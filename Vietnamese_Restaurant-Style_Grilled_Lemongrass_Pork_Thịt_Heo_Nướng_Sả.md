@@ -21,3 +21,7 @@
 3. Cut the pork into slices approximately ½ inch thick, ensuring no piece extends larger than your palm. Toss the pork with the marinade, working it in thoroughly until evenly coated. Cover and allow to rest at room temperature for 30 minutes to marinate, or store covered in the refrigerator for up to 24 hours (remove from refrigeration 45 minutes before grilling to allow the meat to warm to room temperature).
 
 4. Heat a grill to medium-high temperature. Cook for 6 to 8 minutes, flipping regularly, until the pork is fully cooked through. Use a knife to make a small cut and verify doneness. Place on a serving plate and allow to rest undisturbed for 10 minutes before slicing and plating.
+
+## Healthier Swaps
+
+- Pork tenderloin instead of boneless pork shoulder steak (1.33 pounds)

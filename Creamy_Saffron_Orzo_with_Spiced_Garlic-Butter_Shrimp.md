@@ -26,3 +26,7 @@
 4. Meanwhile, melt remaining 4 tablespoons butter in 12-inch nonstick skillet over medium-low heat. Add 1 tablespoon pul biber and remaining 1 tablespoon minced garlic and cook, stirring constantly, until fragrant, about 30 seconds. Stir in 1 tablespoon tomato paste until fully combined. Transfer to small bowl and set aside. Wipe out skillet with paper towel.
 5. Pat 1 pound shrimp, peeled, deveined, and tails removed, dry with paper towels. Combine shrimp, 1 teaspoon vegetable oil, and remaining ¼ teaspoon salt in now-empy skillet and toss to coat. Spread into even layer. Cook over high heat until edges turn pink, 3 to 4 minutes. Remove skillet from heat. Working quickly, use tongs to flip each shrimp. Let stand until second side is opaque, about 2 minutes. Add butter mixture to skillet and stir until shrimp is coated.
 6. Transfer orzo to wide serving bowl. Top with shrimp; sprinkle with 3 tablespoons chopped mint; and serve, passing lemon wedges separately.
+
+## Healthier Swaps
+
+- Cut the unsalted butter to 2 tablespoons (recipe calls for 6 tablespoons)

@@ -32,3 +32,7 @@
 3. Heat grill to medium-high and oil the grates. Grill chicken 4-5 minutes per side until cooked through. Grill corn alongside until charred all over.
 4. Slice chicken. Cut corn kernels off the cob.
 5. Toss lettuce with dressing in a large bowl. Arrange chicken, corn, and avocado over greens. Drizzle with additional dressing and serve remaining dressing on the side with Fritos.
+
+## Healthier Swaps
+
+- Skip the Fritos

@@ -62,3 +62,7 @@
 - **Kashmiri red chili powder** — regular mild chili flakes work fine
 
 Adapted from [Indian Healthy Recipes](https://www.indianhealthyrecipes.com/saag-paneer/)
+
+## Healthier Swaps
+
+- Skip the heavy cream

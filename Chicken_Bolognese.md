@@ -32,3 +32,7 @@ Be sure to use ground chicken, not ground chicken breast (also labeled 99 percen
 3. Increase heat to medium and add ground chicken, breaking up meat into very small pieces with wooden spoon, until no longer pink, 5 to 7 minutes. Stir in tomato paste, garlic, thyme, 2 teaspoons kosher salt, oregano, and red pepper flakes, and cook over medium heat, until dark fond begins to form on bottom of pot, 2 to 4 minutes.
 4. Add red wine and simmer until liquid has mostly evaporated, 1 to 2 minutes. Add crushed tomatoes and milk and bring to boil over medium-high heat. Reduce heat to low and simmer, uncovered, stirring occasionally, until sauce thickens slightly, 15 to 20 minutes.
 5. Reduce heat to low and stir in Parmesan, pasta, and 1/2 cup reserved pasta water. Off heat, stir in basil and red wine vinegar (if using). Season with salt and pepper flakes to taste. Serve, passing additional Parmesan separately.
+
+## Healthier Swaps
+
+- Whole-wheat pasta (tubular) instead of pasta (paccheri or tubular) (1 lb)

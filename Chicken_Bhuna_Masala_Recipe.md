@@ -65,3 +65,7 @@
 17. Put a lid on the pan and let it cook gently on low heat until the chicken is fully cooked and soft. Should the masala start to stick or burn, pour approximately ¼ cup of hot water down the sides of the pan, making sure not to pour it directly onto the chicken.
 
 18. Check the salt level and make changes if necessary. Break apart and scatter kasuri methi on top. Top with a sprinkle of fresh coriander leaves to finish.
+
+## Healthier Swaps
+
+- Cut the oil to 2 tablespoons (recipe calls for 1/4 cup)

@@ -19,3 +19,8 @@
 2. Lay 1 large piece of foil on counter and top with large piece of parchment. Combine 1½ pounds cherry tomatoes, remaining 2 tablespoons butter, and ½ teaspoon salt on parchment. Gather edges of foil and parchment over tomatoes and crimp to seal, leaving small opening. Sprinkle chicken with remaining 1 teaspoon salt.
 3. Grill 4 (6- to 8-ounce) trimmed, boneless, skinless chicken breasts or 1½ to 2 pounds trimmed boneless, skinless chicken thighs; bread; and tomatoes over hot fire. Cook chicken and bread until chicken is charred and cooked through and bread is toasted, 8 to 12 minutes for breasts (160 degrees) or 10 to 15 minutes for thighs (175 degrees), flipping as needed for even browning (peel foil to check bread color). Cook tomatoes until they burst, 15 to 20 minutes.
 4. Slice chicken and bread. Divide chicken, tomatoes, and 1 (8-ounce) quartered, room-temperature ball burrata cheese among individual plates. Sprinkle with remaining 1 tablespoon parsley. Serve with bread.
+
+## Healthier Swaps
+
+- Cut the unsalted butter to 3 tablespoons (recipe calls for 6 tablespoons)
+- Cut the burrata cheese to 4 ounces (recipe calls for 8 ounces)

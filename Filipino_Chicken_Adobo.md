@@ -20,3 +20,7 @@
 5. Lower heat to medium-low and simmer uncovered 20 minutes. Flip chicken skin-side up and continue cooking until the thickest part registers 175°F, about 15 minutes more. Move chicken to a platter and cover loosely with foil.
 6. Remove bay leaves and skim fat from the surface of the sauce. Return skillet to medium-high heat and cook the sauce until thickened, 5 to 7 minutes.
 7. Pour sauce over chicken, garnish with scallion, and serve.
+
+## Healthier Swaps
+
+- Light coconut milk instead of full-fat (one 13.5-oz can)

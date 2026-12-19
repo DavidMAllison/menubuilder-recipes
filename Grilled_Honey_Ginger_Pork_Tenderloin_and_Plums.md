@@ -25,3 +25,7 @@
 2. Pat pork dry with paper towels and sprinkle with salt, pepper, and cinnamon. Grill over hot fire (covered if using gas) until pork is browned on all sides and registers 140 degrees, 12 to 14 minutes. Brush with reserved butter mixture and continue to cook 1 minute longer. Transfer to cutting board and tent with foil. Grill plums cut side down over hot fire until lightly caramelized, 2 to 4 minutes. Transfer to serving platter.
 
 3. Slice pork and transfer to serving platter, reserving any accumulated juices. Stir lemon juice and accumulated juices into remaining butter mixture. Drizzle pork and plums with sauce. Serve.
+
+## Healthier Swaps
+
+- Cut the unsalted butter to 2 tablespoons (recipe calls for 6 tablespoons)

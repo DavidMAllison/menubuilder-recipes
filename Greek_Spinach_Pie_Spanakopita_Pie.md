@@ -31,3 +31,7 @@
 7. Place the cooled spinach filling in the middle and spread it out. Gently gather the edges upwards, brushing (or spraying) any dry spots (on the outside edges) with a little oil,  and bring them up over the filling, folding, gathering towards the middle. It will not look perfect. 🙂
 8. – in the lower middle of your oven, checking at 25 minutes -and if necessary, rotate and lay a piece of foil gently over top (do try to attach it).  Bake another 30 minutes letting those eggs cook through. You can also lower the oven to 325F if it looks like it is getting too dark.
 9. Let cool 15-20 minutes before cutting with a sharp knife.
+
+## Healthier Swaps
+
+- Cut the gruyere cheese to 0.5 cup (recipe calls for 1.25 cups)

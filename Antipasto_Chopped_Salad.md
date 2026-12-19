@@ -19,3 +19,9 @@
 
 1. Whisk oil, vinegar, shallot, oregano, ½ teaspoon salt, and ½ teaspoon pepper together in large bowl. Add tomatoes, cucumber, and pepperoncini to bowl and gently toss to coat with dressing; let tomato mixture sit for 10 minutes.
 2. Add lettuce, salami, provolone, parsley, ¼ teaspoon salt, and ¼ teaspoon pepper to tomato mixture and gently toss to combine. Season with salt and pepper to taste. Transfer to platter and serve.
+
+## Healthier Swaps
+
+- Cut the salami to 3 ounces (recipe calls for 6 ounces)
+- Cut the provolone cheese to 2 ounces (recipe calls for 4 ounces)
+- Add 15 ounces chickpeas, rinsed

@@ -54,3 +54,7 @@ Cook Time: 35 minutes
 
 - Steamed basmati or jasmine rice, warm naan, rice noodles, or cauliflower rice for low-carb.
 - Cucumber raita or mango chutney on the side.
+
+## Healthier Swaps
+
+- Light coconut milk instead of full-fat (one 14-oz can)

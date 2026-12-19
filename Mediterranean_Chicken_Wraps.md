@@ -18,3 +18,7 @@
 
 1. Combine chicken, feta, yogurt, red peppers, olives, shallot, lemon zest and juice, salt, and pepper in bowl.
 2. Lay tortillas on counter and divide arugula among tortillas. Top arugula with chicken mixture and roll up tightly. Serve.
+
+## Healthier Swaps
+
+- Whole-wheat tortillas instead of flour tortillas (4)

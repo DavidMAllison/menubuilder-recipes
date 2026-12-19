@@ -25,3 +25,7 @@
 3. Return the chicken to the pan by placing it among the vegetables with skin exposed above the liquid level while the majority of the meat is submerged. Place the pan in the oven and leave uncovered for cooking until the chicken reaches complete tenderness and the liquid volume decreases by approximately half, approximately 45 minutes.
 
 4. Take the pan from the oven and move the chicken to a serving platter. Whisk butter into the pan's contents and adjust the seasoning with salt and pepper to your preference. Serve right away by ladling the cabbage mixture and its sauce into shallow bowls and arranging chicken pieces on top.
+
+## Healthier Swaps
+
+- Cut the slab bacon to 3 ounces (recipe calls for 8 ounces)

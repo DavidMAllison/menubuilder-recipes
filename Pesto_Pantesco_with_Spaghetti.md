@@ -22,3 +22,7 @@ Capers packed in salt have a complex flavor central to the dish — sold at spec
 1. Bring 4 quarts water to boil in large pot. While water comes to boil, pulse almonds in food processor until most pieces are no bigger than 1/4 inch, 8-10 pulses. Add tomatoes, basil, parsley, capers, garlic, salt, and pepper flakes and pulse until a cohesive mixture forms, 8-10 pulses. Scrape down sides of bowl. With processor running, slowly add oil in a steady stream until emulsified, 15-20 seconds. Transfer half of pesto to a large serving bowl.
 
 2. Add pasta and 1 tbsp salt to boiling water and cook, stirring often, until al dente. Reserve 1/4 cup cooking water, then drain pasta and transfer to bowl with pesto. Top with remaining pesto and toss until well combined, taking care not to leave pesto at the bottom of the bowl. Adjust consistency with reserved cooking water as needed, 1 tbsp at a time. Season with salt to taste and serve immediately.
+
+## Healthier Swaps
+
+- Whole-wheat spaghetti instead of spaghetti (1 lb)

@@ -31,3 +31,7 @@
 3. For the dumplings: Meanwhile, whisk flour, cornmeal, sugar, baking powder, baking soda, and salt together in large bowl. Stir buttermilk and melted butter together in second bowl until butter forms clumps. Add buttermilk mixture to flour mixture and stir with rubber spatula until incorporated.
 4. Add chicken and cilantro to chili and stir until incorporated. Using greased ¼-cup dry measuring cup (and using spoon as needed to free dough from cup), drop 8 level scoops of dough around perimeter of pot and 1 level scoop of dough in center, spacing scoops about ½ inch apart.
 5. Bake, uncovered, until tops of dumplings are golden brown, about 25 minutes. Let cool for 15 minutes before serving.
+
+## Healthier Swaps
+
+- Cut the melted butter in the dumplings to 4 tablespoons (recipe calls for 8)

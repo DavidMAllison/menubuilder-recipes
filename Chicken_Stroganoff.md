@@ -28,3 +28,9 @@
 4. Melt remaining 2 tablespoons butter in now-empty skillet over medium-high heat. Add mushrooms, onion, remaining ½ teaspoon salt, and remaining ½ teaspoon pepper and cook until any liquid has evaporated and vegetables just begin to brown, 7 to 9 minutes. Stir in garlic, tomato paste, thyme, and remaining 1 tablespoon flour and cook until fragrant, about 30 seconds.
 5. Stir in broth and sherry and bring to simmer, scraping up any browned bits. Add chicken and any accumulated juices and cook until warmed through and sauce thickens slightly, about 1 minute.
 6. Off heat, stir in sour cream until thoroughly combined. Season with salt and pepper to taste. Transfer noodles to shallow bowls and spoon stroganoff over top. Sprinkle with parsley and extra paprika. Serve with extra sour cream.
+
+## Healthier Swaps
+
+- Cut the unsalted butter to 2 tablespoons (recipe calls for 6 tablespoons)
+- Plain greek yogurt instead of sour cream (0.33 cup)
+- Whole-wheat egg noodles instead of egg noodles (12 ounces)

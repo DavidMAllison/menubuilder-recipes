@@ -29,3 +29,7 @@
 5. Transfer browned thighs to the baking dish and coat thoroughly with the chermoula paste.
 6. Bake 25-30 minutes until internal temperature reaches 165°F.
 7. Broil 1-2 minutes to crisp the skin. Garnish with fresh herbs and serve.
+
+## Healthier Swaps
+
+- Bone-in skinless chicken thighs instead of bone-in, skin-on chicken thighs (3 pounds)

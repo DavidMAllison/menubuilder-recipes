@@ -29,3 +29,8 @@ Original recipe
 3. Kids first: bowl of plain rice, beans, and plain protein before toppings go on.
 4. Adults: rice base, beans, protein, pickled onions, sour cream, Oaxacan cheese, hot sauce.
 
+## Healthier Swaps
+
+- Brown rice instead of white rice (1.5 cups) -- brown rice cooks longer: about 45 minutes, with 1/2 cup more liquid
+- Plain greek yogurt instead of sour cream (0.5 cup)
+- Cut the Oaxacan cheese (quesillo) to 3 oz (recipe calls for 6 oz)

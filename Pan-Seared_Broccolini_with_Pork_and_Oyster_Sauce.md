@@ -23,3 +23,7 @@
 3. Heat the fat until barely smoking, then add the broccolini. Cook, stirring once or twice, until well charred.
 4. Add the oyster sauce mixture, cover, and reduce heat to low. Cook until the broccolini is tender.
 5. Off heat, stir in the pork and scallions. Serve with steamed rice.
+
+## Healthier Swaps
+
+- Ground chicken instead of ground pork (1 lb)

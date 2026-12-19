@@ -20,3 +20,7 @@
 1. Combine rice, water, 1 cup coconut milk, 1 tablespoon sugar, and ¾ teaspoon salt in large saucepan. Bring to boil over high heat. Reduce heat to low to maintain bare simmer. Cover and cook until liquid is absorbed, about 20 minutes. Remove saucepan from heat and let sit, covered, for 10 minutes. Mix rice gently but thoroughly with rubber spatula.
 2. Meanwhile, whisk vinegar, pepper flakes, 1 tablespoon sugar, and 1 teaspoon salt in bowl until sugar is dissolved. Add cucumber, peanuts, and cilantro and toss to combine. Let stand until ready to serve, tossing occasionally.
 3. Cook curry paste, 1 tablespoon coconut milk, remaining 1 teaspoon sugar, and remaining ½ teaspoon salt in 12-inch nonstick skillet over medium-high heat until mixture is dry, about 3 minutes. Add shrimp and cook, stirring occasionally, until shrimp are opaque throughout, 4 to 5 minutes. Stir in remaining 5 tablespoons coconut milk. Bring to simmer, then remove from heat. Serve shrimp with coconut rice and cucumber relish.
+
+## Healthier Swaps
+
+- Light coconut milk instead of full-fat (1.25 cups)

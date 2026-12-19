@@ -23,3 +23,7 @@
 5. Using tongs or a kitchen towel to handle, carefully juice the caramelized lemon halves (they will be very hot from the oven still) into a small bowl to yield 2 tablespoons juice. Whisk in fresh lemon juice and miso until smooth. Set aside.
 6. Taking care if handle is still hot, return skillet with any remaining fat and browned bits to stovetop over medium-high heat and add garlic, chile, if using, and 2 thyme sprigs. Cook, stirring constantly, until garlic is softened and fragrant, about 1 minute. Add chicken broth and bring to a boil over medium-high; cook, stirring occasionally, until reduced by half, about 5 minutes. Stir in reserved lemon-miso mixture. Whisk in butter a few pieces at a time and cook at a boil until just emulsified, about 30 seconds. Remove from heat and set aside. Remove chile, if using.
 7. If desired, slice chicken on a sharp bias and transfer to individual serving plates. Serve sauce with chicken.
+
+## Healthier Swaps
+
+- Cut the unsalted butter to 2 tablespoons (recipe calls for 5 tablespoons)

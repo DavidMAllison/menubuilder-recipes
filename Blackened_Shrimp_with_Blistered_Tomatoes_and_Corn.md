@@ -23,3 +23,7 @@
 3. Wipe the skillet clean. Melt 1 tablespoon butter over medium heat. Add corn and cook, stirring occasionally, until kernels soften, about 2 minutes, then cover and cook until fully softened, about 2 minutes more. Add to the tomato bowl with basil, 1 tablespoon chives, and remaining 1/2 teaspoon salt.
 4. Wipe the skillet again and melt the remaining 1 tablespoon butter over medium-high heat. Add shrimp in a single layer and cook 1-2 minutes per side until opaque.
 5. Transfer shrimp to a platter and top with the remaining 1 tablespoon chives. Serve alongside the corn and tomato mixture.
+
+## Healthier Swaps
+
+- Extra-virgin olive oil instead of unsalted butter (3 tablespoons)

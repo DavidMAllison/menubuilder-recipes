@@ -21,3 +21,7 @@
 3. Place cornflour, pork cracklings, salt and warm water in a bowl and mix well. Gently knead the dough until it is very soft and smooth.
 4. To form the dumplings divide the dough into 16 small balls, pressing your thumb in the center of each ball. This will form a little well, like a belly button in the center of the dumpling.
 5. Add the dumplings to the simmer beans, the epazote branch (if using), and season with salt and keep simmering. Soup is ready as soon as dumplings float on the surface. Serve warm and enjoy!
+
+## Healthier Swaps
+
+- Skip the pork cracklings

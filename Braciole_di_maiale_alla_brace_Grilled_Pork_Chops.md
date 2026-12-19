@@ -21,3 +21,7 @@
 4. Place the chops on the grill and cook until they reach an internal done state and develop a golden brown crust on each side—approximately 3 minutes per side for thin chops, or 5 minutes per side for thicker cuts.
 
 5. Allow the cooked chops several minutes of rest before plating and serving.
+
+## Healthier Swaps
+
+- Extra-virgin olive oil instead of leaf lard (1 tablespoon)

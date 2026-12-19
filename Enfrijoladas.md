@@ -32,3 +32,7 @@
 7. Dip each fried tortilla in bean sauce, stuff with 2 tablespoons cheese mixture, and roll into a flute. Repeat with remaining tortillas.
 8. Spoon bean sauce onto each plate, place three enfrijoladas on top, and cover with more sauce. Top with crema Mexicana, queso fresco, Pico de Gallo, and avocado slices. Serve.
 
+## Healthier Swaps
+
+- Cut the queso fresco to 8 oz (recipe calls for 2 lbs)
+- Plain greek yogurt instead of crema Mexicana (0.5 cup)

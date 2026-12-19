@@ -24,3 +24,7 @@
 3. Add onion and ginger (or garlic); cook until fragrant.
 4. Stir in the gochujang mixture and cook until pork is tender and coated.
 5. Serve with steamed rice or lettuce leaves. Garnish with scallions, sesame oil, or sesame seeds if desired.
+
+## Healthier Swaps
+
+- Pork tenderloin instead of boneless pork shoulder (1 lb)

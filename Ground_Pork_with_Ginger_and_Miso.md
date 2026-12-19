@@ -21,3 +21,7 @@
 2. Add the miso and cook, stirring constantly, until the miso darkens slightly.
 3. Add the pork, mirin, soy sauce, and 1/3 cup water. Cook, stirring to break up the meat, until liquid evaporates and meat begins to crisp.
 4. Remove from heat and stir in 2 tablespoons water. Serve sprinkled with scallion greens and optional toasted sesame seeds.
+
+## Healthier Swaps
+
+- Ground chicken instead of ground pork (1.5 lbs)

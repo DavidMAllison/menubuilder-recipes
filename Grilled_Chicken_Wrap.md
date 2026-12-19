@@ -22,3 +22,7 @@
 3. Whisk together Greek yogurt, lemon juice, minced garlic, herbs, and a pinch of salt for the sauce.
 4. Warm tortillas. Spread each with the yogurt sauce, then layer with lettuce, tomato, and sliced chicken.
 5. Roll tightly, slice in half, and serve.
+
+## Healthier Swaps
+
+- Whole-wheat tortillas instead of flour tortillas (4 (10-inch))

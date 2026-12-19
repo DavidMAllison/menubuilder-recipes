@@ -23,3 +23,7 @@
 2. Preheat 6-quart air fryer at 400°F (205 °C) for 5 minutes. Add marinated salmon to air fryer basket in a single layer. Cook until caramelized around the edges and just cooked through, 5 to 8 minutes.
 3. For the Carrot and Cucumber Salad: Meanwhile, using a Y-peeler, shave carrots lengthwise into ribbons, rotating carrot as needed. (Alternatively, use a mandolin to shave the carrots.) Once carrots can no longer be peeled, thinly slice any remaining carrots. In a large bowl, toss carrots, cucumber, dill, lemon juice, remaining 1/2 teaspoon salt, and remaining 1/4 teaspoon pepper to combine.
 4. To serve , place 1 cup rice in each bowl. Top with cooked salmon and carrot mixture. Drizzle with reserved harissa mixture, and garnish with dill, if desired. Serve with avocado slices, if desired.
+
+## Healthier Swaps
+
+- Cooked brown rice instead of cooked rice (4 cups)

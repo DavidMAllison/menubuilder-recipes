@@ -25,3 +25,7 @@
 4. Place 2 chicken halves in prepared flour mixture, and turn to coat; tap off excess flour mixture, and transfer chicken to the large plate. Repeat process with remaining chicken halves.
 5. In a large stainless steel, cast iron, or carbon steel skillet, heat oil over medium-high until shimmering. Working in batches, add two chicken pieces to hot oil; cook, undisturbed, until golden brown on both sides, 4 to 5 minutes total. Repeat process with remaining 2 chicken pieces. Place browned chicken halves on prepared baking sheet, and place in warm oven (do not wipe out skillet).
 6. While chicken is resting in oven, heat the same skillet over medium-high. Add wine; cook, stirring occasionally and scraping up browned bits from bottom of skillet, until reduced to about 1/4 cup, 3 to 4 minutes. Add stock and cook, stirring constantly, until mixture has reduced to about 1/3 cup, 3 to 4 minutes. Reduce heat to medium-low. Add garlic, butter, lemon juice, 1 tablespoon of parsley, 1 tablespoon of chives, 2 teaspoons tarragon (if using), remaining 1/2 teaspoon salt, and remaining 1/4 teaspoon pepper; cook, swirling and stirring constantly, until butter is completely melted, about 1 minute. Spoon sauce over chicken, and garnish with remaining chives, parsley, and additional tarragon (if using), lemon zest, and flaky salt. Serve immediately.
+
+## Healthier Swaps
+
+- Cut the unsalted butter to 2 tablespoons (recipe calls for 5 tablespoons)

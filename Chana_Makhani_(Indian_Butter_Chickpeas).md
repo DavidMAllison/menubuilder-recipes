@@ -31,3 +31,8 @@ Be sure to wear disposable gloves while prepping the serrano chile. Serve with b
 4. Stir in cream and let cool slightly. Tip saucepan to one side and use immersion blender to carefully process sauce until smooth, 30 to 60 seconds, making sure to keep head of blender and blade completely submerged. (Alternatively, carefully transfer sauce to blender jar, hold lid firmly in place with folded dish towel, and process until smooth. Return sauce to saucepan.)
 5. Add chickpeas to saucepan and bring to simmer over medium heat. Cover saucepan with lid; reduce heat to low; and cook, stirring and scraping bottom of pan occasionally, for 15 minutes.
 6. Turn off heat. Add 2 tablespoons cilantro and remaining 2 tablespoons chilled butter. Stir until well combined and butter is melted. Serve, sprinkling individual portions with remaining 1 tablespoon cilantro.
+
+## Healthier Swaps
+
+- Cut the unsalted butter to 2 tbsp (recipe calls for 4 tbsp)
+- Half-and-half instead of heavy cream (1 cup)

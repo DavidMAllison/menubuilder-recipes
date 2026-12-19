@@ -33,3 +33,7 @@
 8. Add the carrots to the saucepan, and continue forming the meatballs, about 12 in total.
 9. Once the meatballs are in the broth, add the potatoes. Continue cooking for 5 more minutes and stir in the squash, then simmer for another 10 to 12 minutes. About 5 minutes before everything is done cooking, add the chopped cilantro and season with salt if needed.
 10. Serve in medium bowls, along with the rice (if using) or beans, and warm tortillas.
+
+## Healthier Swaps
+
+- Lean ground turkey instead of ground beef (1 pound)

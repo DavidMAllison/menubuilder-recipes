@@ -24,3 +24,7 @@
 4. Distribute the seasoning mixture over the pork. Using either stirring or preferably hand massage, ensure each pork strip receives an even coating. Load the pork onto the skewers and apply a light brush of oil across the surface.
 
 5. Bring your grill to medium-high heat or ignite charcoal to the same temperature. (Alternatively, position a cast-iron grill pan on your stovetop over medium-high heat.) Apply a light coat of oil to the cooking surface. Once adequately heated, position the pork on the grill or pan and cook for 8 to 12 minutes, rotating regularly, until the surface develops light charring and the meat reaches complete doneness. (Create a small cut in a piece to confirm it has cooked through.) Move the skewers onto a serving plate and present while hot.
+
+## Healthier Swaps
+
+- Pork tenderloin instead of boneless pork shoulder (1.25 pounds)

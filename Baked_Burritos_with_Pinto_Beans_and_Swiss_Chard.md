@@ -26,3 +26,9 @@
 3. Using potato masher, coarsely mash half of beans with remaining ½ cup broth in bowl, then stir into pot. Cook, stirring constantly, until liquid is nearly evaporated, about 3 minutes. Off heat, stir in lime juice and remaining whole beans; cover to keep warm.
 4. Adjust oven rack 6 inches from broiler element and heat broiler. Wrap tortillas in damp dish towel and microwave until warm and pliable, about 1 minute. Lay warm tortillas on counter. Mound warm rice, chard-bean mixture, and 1½ cups Monterey Jack across center of tortillas, close to bottom edge. Working with 1 tortilla at a time, fold sides of tortilla over filling, then fold up bottom of tortilla, pulling back on it firmly to tighten it around filling and continue to roll tightly into burrito.
 5. Place burritos, seam side down, on aluminum foil–lined baking sheet, and sprinkle remaining 1 cup Monterey Jack over top. Broil until cheese is melted and starting to brown, 3 to 5 minutes. Serve.
+
+## Healthier Swaps
+
+- Long-grain brown rice instead of long-grain white rice (0.75 cup) -- brown rice cooks longer: about 45 minutes, with 1/2 cup more liquid
+- Whole-wheat tortillas instead of flour tortillas (6)
+- Cut the monterey jack cheese to 5 ounces (recipe calls for 10 ounces)

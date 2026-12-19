@@ -22,3 +22,8 @@
 2. Heat the oil in a medium (3- to 4-quart) saucepan over medium-high.  Add the onion and garlic and cook, stirring frequently, until golden, about 7 minutes.  Scoop up the onion and garlic with a slotted spoon, pressing them against the side of the pan to leave behind as much oil as possible, and transfer to the blender.  Process until smooth.
 3. Raise the heat under the pan to medium-high.  When quite hot, add the puree and stir nearly constantly, until thickened to the consistency of tomato paste, about 6 minutes. Add the broth and epazote.  Reduce the heat to medium-low and simmer for 15 minutes.  Taste and season with salt, usually about a generous teaspoon (depending on the saltiness of the broth).
 4. Just before serving, add the chicken to the simmering broth.  Divide the avocado, cheese and tortilla chips between serving bowls.  When the chicken is done (160 degrees for breasts, usually about 5 minutes, or 175 degrees for thighs, usually about 7 to 8 minutes), ladle the soup into the bowls.
+
+## Healthier Swaps
+
+- Cut the shredded mexican melting cheese to 0.75 cup (recipe calls for 1.5 cups)
+- Cut the tortilla chips to 2 cups (recipe calls for 1 quart)

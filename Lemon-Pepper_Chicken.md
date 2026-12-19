@@ -25,3 +25,7 @@
 5. To prepare the Sauce: As the chicken rests, place the skillet back on medium-high heat. Incorporate the remaining 1/4 teaspoon each of salt and pepper into the pan drippings and stir nonstop for 1 minute. Pour in wine and stir without pause until the volume reduces by half, approximately 2 minutes.
 
 6. Introduce butter and whisk continuously until it melts completely, roughly 1 minute. Reduce to medium heat and continue whisking constantly to achieve a smooth, emulsified sauce, about 1 minute. (The finished sauce should coat a spoon's back, and a line drawn through it with your finger should remain visible.) Incorporate the reserved lemon juice and thyme by whisking. Pour sauce over the chicken and top with additional freshly ground black pepper, thyme, and the lemon zest you set aside initially.
+
+## Healthier Swaps
+
+- Cut the unsalted butter to 2 tablespoons (recipe calls for 4 tablespoons)

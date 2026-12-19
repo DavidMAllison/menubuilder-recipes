@@ -27,3 +27,8 @@
 3. Transfer chicken to a cutting board and shred into bite-size pieces. Simmer sauce until slightly thickened, about 5 minutes. Stir chicken and bacon back into sauce.
 4. Meanwhile, bring milk and remaining 3.5 cups broth to boil in a large saucepan. Whisk in polenta and remaining 1/2 teaspoon salt. Reduce heat to medium-low; cook until thickened, about 3 minutes.
 5. Serve braised chicken and mushroom sauce over polenta. Garnish with parsley if desired.
+
+## Healthier Swaps
+
+- Cut the bacon to 2 slices (recipe calls for 6 slices)
+- Low-fat milk instead of milk (1.5 cups)
