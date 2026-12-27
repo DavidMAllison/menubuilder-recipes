@@ -3151,7 +3151,7 @@
   },
   "Seared_Fish_with_Tomatoes_Olives_and_Pickled_Jalapeños": {
     "health": "Heart-Healthy",
-    "time": "",
+    "time": "30 min",
     "servings": "3 to 4",
     "cuisine": "Mexican",
     "source": "Rick Bayless",
@@ -3160,7 +3160,7 @@
   },
   "Mahi_Mahi_a_la_Veracruzana": {
     "health": "Heart-Healthy",
-    "time": "",
+    "time": "35 min",
     "servings": "6",
     "cuisine": "Mexican",
     "source": "Rick Bayless",
@@ -3322,7 +3322,7 @@
   },
   "Mediterranean_Couscous_Salad_with_Smoked_Trout": {
     "health": "Moderate",
-    "time": "",
+    "time": "25 min",
     "servings": "",
     "cuisine": "Mediterranean",
     "source": "America's Test Kitchen",
@@ -3349,7 +3349,7 @@
   },
   "Shrimp_and_White_Bean_Salad_with_Garlic_Toasts": {
     "health": "Heart-Healthy",
-    "time": "",
+    "time": "20 min",
     "servings": "",
     "cuisine": "Italian",
     "source": "America's Test Kitchen",
@@ -3358,7 +3358,7 @@
   },
   "30-Minute_Shrimp_and_Pasta_Salad_with_Fennel_and_Feta": {
     "health": "Moderate",
-    "time": "",
+    "time": "30 min",
     "servings": "",
     "cuisine": "Mediterranean",
     "source": "America's Test Kitchen",
@@ -3606,6 +3606,15 @@
     "cuisine": "Indian",
     "source": "Claude (original)",
     "source_url": "https://davidmallison.github.io/menubuilder-recipes/Coconut-Lime_Shrimp_with_Spinach_and_Tomatoes",
+    "video_url": ""
+  },
+  "Achari_Aloo_Gobi_Recipe_-_Spicy_Indian_Cauliflower_Stir_Fry": {
+    "health": "Heart-Healthy",
+    "time": "50 minutes",
+    "servings": "4",
+    "cuisine": "North Indian Recipes",
+    "source": "Archana's Kitchen",
+    "source_url": "https://www.archanaskitchen.com/recipe/achaari-aloo-gobi-recipe-cauliflower-in-pickling-spices-indian-vegetarian",
     "video_url": ""
   }
 }
