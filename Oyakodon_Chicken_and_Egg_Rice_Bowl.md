@@ -6,7 +6,7 @@
 - 10 oz boneless, skinless chicken thighs or boneless, skinless chicken breasts, trimmed
 - 1 Tbsp sake ((for marinating the chicken; substitute with Chinese rice wine or dry sherry, or omit))
 - 3-4  large eggs (50 g each w/o shell)
-- ½ cup dashi (Japanese soup stock; instant dashi powder dissolved in hot water works)
+- ½ cup dashi (Japanese soup stock), or ¼ tsp instant dashi granules dissolved in ½ cup hot water
 - 2 Tbsp soy sauce
 - 2 Tbsp mirin
 - 2 tsp sugar
@@ -43,3 +43,8 @@
 24. Portion 2 servings cooked Japanese short-grain rice into individual donburi or other serving bowls. Slide the cooked chicken and egg mixture onto the steamed rice and drizzle the desired amount of pan sauce on top. Repeat Steps 1 to 6 with the remaining ingredients.
 25. Serve the Oyakodon with optional shichimi togarashi (Japanese seven spice) for a spicy kick and Japanese sansho pepper for a peppery fragrance on the side.
 26. You can keep the leftovers in an airtight container and store in the refrigerator for up to 2–3 days.
+
+## Notes
+
+- Instant dashi granules vs. bonito flakes: for ½ cup dashi, use ¼ tsp granules (dissolve, no straining) or about 2 Tbsp loosely packed flakes (steep and strain). Strength varies by brand, so follow the package ratio if it gives one.
+- Instant granules are usually salted: start with 1½ Tbsp soy sauce instead of 2, then add more to taste.
