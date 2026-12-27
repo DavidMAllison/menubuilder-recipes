@@ -6,7 +6,7 @@
 - 10 oz boneless, skinless chicken thighs or boneless, skinless chicken breasts, trimmed
 - 1 Tbsp sake ((for marinating the chicken; substitute with Chinese rice wine or dry sherry, or omit))
 - 3-4  large eggs (50 g each w/o shell)
-- ½ cup dashi (Japanese soup stock)
+- ½ cup dashi (Japanese soup stock; instant dashi powder dissolved in hot water works)
 - 2 Tbsp soy sauce
 - 2 Tbsp mirin
 - 2 tsp sugar
